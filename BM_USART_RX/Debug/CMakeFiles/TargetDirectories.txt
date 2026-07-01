@@ -1,0 +1,3 @@
+/home/maryana-moraes/Documentos/UFC/9_semestre/micro/praticas/p7/BM_USART_RX/Debug/CMakeFiles/BM_USART_RX.dir
+/home/maryana-moraes/Documentos/UFC/9_semestre/micro/praticas/p7/BM_USART_RX/Debug/CMakeFiles/edit_cache.dir
+/home/maryana-moraes/Documentos/UFC/9_semestre/micro/praticas/p7/BM_USART_RX/Debug/CMakeFiles/rebuild_cache.dir

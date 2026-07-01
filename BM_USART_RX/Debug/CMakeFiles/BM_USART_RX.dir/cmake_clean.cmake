@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "BM_USART_RX.elf"
+  "BM_USART_RX.pdb"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Sources/main.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Sources/main.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Sources/syscalls.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Sources/syscalls.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Sources/sysmem.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Sources/sysmem.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Sources/system_stm32f1xx.c.obj"
+  "CMakeFiles/BM_USART_RX.dir/Sources/system_stm32f1xx.c.obj.d"
+  "CMakeFiles/BM_USART_RX.dir/Startup/startup_stm32f103c8tx.s.obj"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang ASM C)
+  include(CMakeFiles/BM_USART_RX.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
